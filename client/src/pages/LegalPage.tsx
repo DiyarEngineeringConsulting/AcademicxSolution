@@ -12,7 +12,7 @@ type LegalPageProps = {
   children?: ReactNode;
 };
 
-const brandLogo = "https://raw.githubusercontent.com/DiyarEngineeringConsulting/AcademicxSolution/main/brand-assets/academix-solution-wordmark-transparent.png";
+const brandLogo = "https://raw.githubusercontent.com/DiyarEngineeringConsulting/Omaraltawil/main/brand-assets/academix-solution-wordmark-transparent.png";
 
 export default function LegalPage({ eyebrow, title, sections, children }: LegalPageProps) {
   return (
@@ -21,7 +21,7 @@ export default function LegalPage({ eyebrow, title, sections, children }: LegalP
         <Link className="legal-brand" href="/"><img className="brand-logo brand-logo-legal" src={brandLogo} alt="Academix Solution" /></Link>
         <Link className="legal-back" href="/"><ArrowRight size={17} /> العودة إلى الرئيسية</Link>
       </header>
-      <section className="legal-hero"><div className="legal-signal-matrix" aria-hidden="true"><i /><i /><i /><i /><i /></div><span>{eyebrow}</span><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p></section>
+      <section className="legal-hero"><span>{eyebrow}</span><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p></section>
       <article className="legal-document">
         {sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.body && <p>{section.body}</p>}{section.items && <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>}</section>)}
         {children}
