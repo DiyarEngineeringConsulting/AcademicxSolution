@@ -1,4 +1,4 @@
-/* Design direction: Sapphire Teal editorial surface — Arabic legal reading, misty ivory document, approved Academix mark. */
+/* Design direction: Academix Sapphire Studio — Arabic legal reading, misty ivory document, approved mark, and signal-matrix motif. */
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
@@ -21,7 +21,7 @@ export default function LegalPage({ eyebrow, title, sections, children }: LegalP
         <Link className="legal-brand" href="/"><img className="brand-logo brand-logo-legal" src={brandLogo} alt="Academix Solution" /></Link>
         <Link className="legal-back" href="/"><ArrowRight size={17} /> العودة إلى الرئيسية</Link>
       </header>
-      <section className="legal-hero"><span>{eyebrow}</span><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p></section>
+      <section className="legal-hero"><span className="legal-matrix" aria-hidden="true"><i /><i /><i /><i /></span><span>{eyebrow}</span><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p></section>
       <article className="legal-document">
         {sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.body && <p>{section.body}</p>}{section.items && <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>}</section>)}
         {children}
