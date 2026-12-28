@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { ArrowLeft, X } from "lucide-react";
 
-const whatsappNumber = "967739750294";
+const whatsappNumber = "967730087023";
 
 type RequestModalProps = { isOpen: boolean; onClose: () => void; serviceName: string };
 
