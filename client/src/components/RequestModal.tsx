@@ -38,15 +38,14 @@ export default function RequestModal({ isOpen, onClose, serviceName }: RequestMo
       <button className="request-backdrop" type="button" aria-label="إغلاق نموذج الطلب" onClick={onClose} />
       <div className="request-card">
         <button className="request-close" type="button" aria-label="إغلاق" onClick={onClose}><X size={21} /></button>
-        <span className="request-label">SERVICE REQUEST / {serviceName}</span>
-        <h2 id="request-modal-title">اطلب <em>{serviceName}</em></h2>
+        <h2 id="request-modal-title">اطلب {serviceName}</h2>
         <p>أرسل تفاصيل احتياجك، وسيفتح واتساب برسالة جاهزة للإرسال إلى Academix Solution.</p>
         <form onSubmit={handleSubmit}>
-          <label>الاسم الكامل<input type="text" name="name" value={formData.name} onChange={event => setFormData({ ...formData, name: event.target.value })} placeholder="أدخل اسمك" autoComplete="name" /></label>
-          <label>رقم الجوال<input type="tel" name="phone" value={formData.phone} onChange={event => setFormData({ ...formData, phone: event.target.value })} placeholder="9671234567" autoComplete="tel" /></label>
+          <label>الاسم الكامل<input autoFocus type="text" name="name" value={formData.name} onChange={event => setFormData({ ...formData, name: event.target.value })} placeholder="أدخل اسمك" autoComplete="name" /></label>
+          <label>رقم الجوال<input type="tel" dir="ltr" name="phone" value={formData.phone} onChange={event => setFormData({ ...formData, phone: event.target.value })} placeholder="9671234567" autoComplete="tel" /></label>
           <label>تفاصيل الطلب<textarea name="details" value={formData.details} onChange={event => setFormData({ ...formData, details: event.target.value })} placeholder="اشرح احتياجاتك بالتفصيل..." rows={4} /></label>
           {error && <p className="request-error" role="alert">{error}</p>}
-          <button className="button button-primary request-submit" type="submit">أرسل عبر واتساب <ArrowLeft size={18} /></button>
+          <button className="studio-button studio-button-primary request-submit" type="submit">أرسل عبر واتساب <ArrowLeft size={18} /></button>
         </form>
       </div>
     </div>

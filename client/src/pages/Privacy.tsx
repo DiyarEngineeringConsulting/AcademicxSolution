@@ -12,4 +12,4 @@ const sections = [
   { title: "8. التواصل معنا", body: "إذا كان لديك أي أسئلة حول سياسة الخصوصية هذه، يرجى التواصل معنا على:", items: ["البريد الإلكتروني: academicx.solution@gmail.com", "التليجرام: https://t.me/AcademicxSolution"] },
 ];
 
-export default function Privacy() { return <LegalPage eyebrow="PRIVACY / ACADEMIX" title="سياسة الخصوصية" sections={sections} />; }
+export default function Privacy() { return <LegalPage title="سياسة الخصوصية" sections={sections} />; }

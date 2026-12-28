@@ -15,4 +15,4 @@ const sections = [
   { title: "11. التواصل معنا", body: "إذا كان لديك أي أسئلة حول الشروط والأحكام، يرجى التواصل معنا على:", items: ["البريد الإلكتروني: academicx.solution@gmail.com", "التليجرام: https://t.me/AcademicxSolution"] },
 ];
 
-export default function Terms() { return <LegalPage eyebrow="TERMS / ACADEMIX" title="شروط الاستخدام" sections={sections} />; }
+export default function Terms() { return <LegalPage title="شروط الاستخدام" sections={sections} />; }

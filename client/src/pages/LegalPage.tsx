@@ -2,26 +2,26 @@
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
+import { Beam } from "@/components/StudioPrimitives";
+import { brandLogo } from "@/data/academix";
 
 type LegalSection = { title: string; body?: string; items?: string[] };
 
 type LegalPageProps = {
-  eyebrow: string;
   title: string;
   sections: LegalSection[];
   children?: ReactNode;
 };
 
-const brandLogo = "https://raw.githubusercontent.com/DiyarEngineeringConsulting/Omaraltawil/main/brand-assets/academix-solution-wordmark-transparent.png";
 
-export default function LegalPage({ eyebrow, title, sections, children }: LegalPageProps) {
+export default function LegalPage({ title, sections, children }: LegalPageProps) {
   return (
     <main className="legal-page" dir="rtl">
       <header className="legal-header">
-        <Link className="legal-brand" href="/"><img className="brand-logo brand-logo-legal" src={brandLogo} alt="Academix Solution" /></Link>
+        <Link className="legal-brand" href="/"><img src={brandLogo} alt="Academix Solution" /></Link>
         <Link className="legal-back" href="/"><ArrowRight size={17} /> العودة إلى الرئيسية</Link>
       </header>
-      <section className="legal-hero"><span className="legal-matrix" aria-hidden="true"><i /><i /><i /><i /></span><span>{eyebrow}</span><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p></section>
+      <section className="legal-hero"><h1>{title}</h1><p>هذه الصفحة جزء من موقع ACADEMIX SOLUTION وتعرض النص المعتمد في المصدر السابق.</p><Beam /></section>
       <article className="legal-document">
         {sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.body && <p>{section.body}</p>}{section.items && <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>}</section>)}
         {children}

@@ -1,6 +1,6 @@
 /* Design direction: Academix Sapphire Studio — original business content separated from interface composition. */
 export const heroImage = "https://d2xsxph8kpxj0f.cloudfront.net/310519663649825384/D9RoQWq4hzNcuC2xHpmFx3/hero-background-jcCwN2TUxMJnbwzu293pDU.webp";
-export const brandLogo = "https://raw.githubusercontent.com/DiyarEngineeringConsulting/AcademicxSolution/main/brand-assets/academix-solution-wordmark-transparent.png";
+export { default as brandLogo } from "@/assets/academicx-wordmark.png";
 
 export const services = [
   { number: "01", label: "ACADEMIC", title: "حل الواجبات", body: "حل شامل وسريع لجميع الواجبات الدراسية بجودة عالية", tags: ["واجبات", "دراسة"] },
