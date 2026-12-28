@@ -1,4 +1,4 @@
-/* Design direction: Editorial Signal Pulse — original Academix request fields, RTL modal, Coral Pulse action, direct WhatsApp handoff. */
+/* Design direction: Editorial Signal Pulse — original Academicx request fields, RTL modal, Coral Pulse action, direct WhatsApp handoff. */
 import { useEffect, useState } from "react";
 import { ArrowLeft, X } from "lucide-react";
 
@@ -39,7 +39,7 @@ export default function RequestModal({ isOpen, onClose, serviceName }: RequestMo
       <div className="request-card">
         <button className="request-close" type="button" aria-label="إغلاق" onClick={onClose}><X size={21} /></button>
         <h2 id="request-modal-title">اطلب {serviceName}</h2>
-        <p>أرسل تفاصيل احتياجك، وسيفتح واتساب برسالة جاهزة للإرسال إلى Academix Solution.</p>
+        <p>أرسل تفاصيل احتياجك، وسيفتح واتساب برسالة جاهزة للإرسال إلى Academicx Solution.</p>
         <form onSubmit={handleSubmit}>
           <label>الاسم الكامل<input autoFocus type="text" name="name" value={formData.name} onChange={event => setFormData({ ...formData, name: event.target.value })} placeholder="أدخل اسمك" autoComplete="name" /></label>
           <label>رقم الجوال<input type="tel" dir="ltr" name="phone" value={formData.phone} onChange={event => setFormData({ ...formData, phone: event.target.value })} placeholder="9671234567" autoComplete="tel" /></label>
